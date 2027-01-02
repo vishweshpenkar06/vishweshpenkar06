@@ -52,31 +52,34 @@
 ## 🚀 Flagship builds — measured, not claimed
 
 <p align="center">
-  <a href="https://github.com/vishweshpenkar06/MCPILOT"><img width="49%" src="https://raw.githubusercontent.com/vishweshpenkar06/portfolio/main/readme-assets/card-mcpilot.svg" alt="MCPilot — 1.000 tool accuracy / 0.970 exact-call"/></a>
+  <a href="https://github.com/vishweshpenkar06/MCPILOT"><img width="49%" src="https://raw.githubusercontent.com/vishweshpenkar06/portfolio/main/readme-assets/card-mcpilot.svg" alt="MCPilot — 1.000 tool accuracy / 0.970 exact-call on template-generated locked set"/></a>
   <a href="https://github.com/vishweshpenkar06/HNSWForge"><img width="49%" src="https://raw.githubusercontent.com/vishweshpenkar06/portfolio/main/readme-assets/card-hnswforge.svg" alt="HNSWForge — 0.99998 recall@10 at 912 QPS"/></a>
   <br/>
   <a href="https://github.com/vishweshpenkar06/RepoPrism"><img width="49%" src="https://raw.githubusercontent.com/vishweshpenkar06/portfolio/main/readme-assets/card-repoprism.svg" alt="RepoPrism — 92.9% hit@6, 100% citation validity"/></a>
   <a href="https://github.com/vishweshpenkar06/Campus-Scope"><img width="49%" src="https://raw.githubusercontent.com/vishweshpenkar06/portfolio/main/readme-assets/card-campusscope.svg" alt="CampusScope — 353K+ cutoff rows modelled"/></a>
   <br/>
   <a href="https://github.com/vishweshpenkar06/AppForge"><img width="49%" src="https://raw.githubusercontent.com/vishweshpenkar06/portfolio/main/readme-assets/card-appforge.svg" alt="AppForge — six-stage LLM pipeline to a runnable app"/></a>
-  <a href="https://github.com/vishweshpenkar06/Meeting-Mind"><img width="49%" src="https://raw.githubusercontent.com/vishweshpenkar06/portfolio/main/readme-assets/card-meetingmind.svg" alt="MeetingMind — 34 unit tests, six meeting modes"/></a>
+  <a href="https://github.com/vishweshpenkar06/Meeting-Mind"><img width="49%" src="https://raw.githubusercontent.com/vishweshpenkar06/portfolio/main/readme-assets/card-meetingmind.svg" alt="MeetingMind — 62 unit tests, six meeting modes"/></a>
   <br/>
   <a href="https://github.com/vishweshpenkar06/DineSense"><img width="49%" src="https://raw.githubusercontent.com/vishweshpenkar06/portfolio/main/readme-assets/card-dinesense.svg" alt="DineSense — 470 floor prices, zero import errors"/></a>
   <a href="https://github.com/vishweshpenkar06/Tiny-Search-Engine"><img width="49%" src="https://raw.githubusercontent.com/vishweshpenkar06/portfolio/main/readme-assets/card-tinysearch.svg" alt="Tiny Search Engine — TF-IDF and BM25 hybrid ranking"/></a>
+  <br/>
+  <a href="https://github.com/vishweshpenkar06/SpotCheck"><img width="49%" src="https://raw.githubusercontent.com/vishweshpenkar06/portfolio/main/readme-assets/card-spotcheck.svg" alt="SpotCheck — open-set leopard re-identification with calibrated abstention; clean D2 top-1 is low (best 0.159)"/></a>
 </p>
 
 <details>
-<summary><b>Full build index — all 8 builds with measured proof (open me)</b></summary>
+<summary><b>Full build index — all 9 builds with measured proof (open me)</b></summary>
 
 | Build | What it does | Measured proof | Code |
 |---|---|---|---|
-| **MCPilot** | Fine-tuned SLM that picks the right MCP tool — or declines | 1.000 tool accuracy / 0.970 exact-call on a locked 500-case set (QLoRA Qwen2.5-1.5B, GGUF) | [Code ↗](https://github.com/vishweshpenkar06/MCPILOT) |
+| **MCPilot** | Fine-tuned SLM that picks the right MCP tool — or declines | 1.000 tool accuracy / 0.970 exact-call on a template-generated locked 500-case set (QLoRA Qwen2.5-1.5B, GGUF); 0.77–0.80 exact-call on a 150-case realistic draft set depending on variant | [Code ↗](https://github.com/vishweshpenkar06/MCPILOT) |
 | **HNSWForge** | ANN vector search written from scratch in Java 25, zero dependencies | recall@10 0.99998 @ 912 QPS (100k SIFT1M) · 375 tests | [Code ↗](https://github.com/vishweshpenkar06/HNSWForge) |
 | **RepoPrism** | Ask a GitHub repo questions, get answers with verified citations | hit@6 92.9% hybrid · 100% citation validity · 2,281 req/s @ p95 4ms | [Code ↗](https://github.com/vishweshpenkar06/RepoPrism) |
 | **CampusScope** | College shortlisting from real MHT-CET / JEE cutoff data | Built on 353k+ cutoff rows · allotment-probability model | [Code ↗](https://github.com/vishweshpenkar06/Campus-Scope) |
 | **AppForge** | Plain-English idea → validated, runnable Next.js + Prisma app | Six-stage LLM pipeline with schema checks + auto-repair | [Code ↗](https://github.com/vishweshpenkar06/AppForge) |
-| **MeetingMind** | Recordings/transcripts → summaries, decisions, action items | Whisper pipeline · 34 unit tests | [Code ↗](https://github.com/vishweshpenkar06/Meeting-Mind) |
+| **MeetingMind** | Recordings/transcripts → summaries, decisions, action items | Whisper pipeline · 62 unit tests | [Code ↗](https://github.com/vishweshpenkar06/Meeting-Mind) |
 | **DineSense** | Local-first restaurant ops: ordering, kitchen tickets, billing | 120-item import: 235 variants, 470 prices, 0 errors | [Code ↗](https://github.com/vishweshpenkar06/DineSense) |
+| **SpotCheck** | Open-set leopard re-identification with calibrated abstention (research prototype, not for enforcement) | Clean D2 top-1 is low: 0.159 best (M2 frozen), M3D2 0.150 with open AUROC 0.596 | [Code ↗](https://github.com/vishweshpenkar06/SpotCheck) |
 | **Tiny Search Engine** | Full-stack search without Elasticsearch — TF-IDF/BM25 + hybrid | Python index + Next.js UI, Docker Compose | [Code ↗](https://github.com/vishweshpenkar06/Tiny-Search-Engine) |
 
 </details>
